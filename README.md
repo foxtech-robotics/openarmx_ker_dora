@@ -23,7 +23,7 @@ Dora teleoperation system for the OpenArmX KER bimanual leader exoskeleton. Buil
 ## Repository Setup
 
 ```bash
-git clone https://github.com/openarmx/openarmx_ker_dora.git
+git clone https://github.com/foxtech-robotics/openarmx_ker_dora.git
 cd openarmx_ker_dora
 uv sync
 source .venv/bin/activate

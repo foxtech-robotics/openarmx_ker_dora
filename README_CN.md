@@ -23,7 +23,7 @@ OpenArmX KER 双臂外骨骼主手的 Dora 遥操作系统。基于 Dora-rs 高�
 ## 获取仓库
 
 ```bash
-git clone https://github.com/openarmx/openarmx_ker_dora.git
+git clone https://github.com/foxtech-robotics/openarmx_ker_dora.git
 cd openarmx_ker_dora
 uv sync
 source .venv/bin/activate
