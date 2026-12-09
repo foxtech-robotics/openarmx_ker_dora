@@ -104,13 +104,11 @@ PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 pytest -v
 
 ## 联系我们
 
-### 成都长数机器人有限公司
+### FOXTECH
 
 | 联系方式 | 信息 |
-|---|---|
-| 邮箱 | [openarmrobot@gmail.com](mailto:openarmrobot@gmail.com) |
-| 电话 / 微信 | +86-17746530375 |
-| 官方网站 | [https://openarmx.com/](https://openarmx.com/) |
-| 在线文档 | [http://docs.openarmx.com/](http://docs.openarmx.com/) |
-| 地址 | 天津经济技术开发区西区新业八街 11 号华城机械厂 |
-| 联系人 | 王先生 |
+|---------|------|
+| 📧 邮箱 | 844219958@qq.com |
+| 📱 电话/微信 | +86-15222800625 |
+| 📍 地址 | 天津市西青区・国家级自主创新示范区（华苑科技园） |
+| 👤 联系人 | 张先生 |
