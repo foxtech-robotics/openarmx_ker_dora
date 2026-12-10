@@ -90,7 +90,6 @@ For details, see the [LICENSE](LICENSE) file or visit: http://creativecommons.or
 
 - **Zhang Li** (张力)
 - Company: Chengdu Changshu Robot Co., Ltd. (成都长数机器人有限公司)
-- Website: https://openarmx.com/
 
 ## Version
 
@@ -106,7 +105,7 @@ This system is part of the OpenArmX robotic platform ecosystem and includes work
 ### FOXTECH
 | Contact | Information |
 |---------|------|
-| 📧 Email | 844219958@qq.com |
-| 📱 Phone / WeChat | +86‑15222800625 |
-| 📍 Address | Huayuan Science Park, National Independent Innovation Demonstration Zone, Xiqing District, Tianjin, China |
-| 👤 Contact Person | Mr. Zhang |
+| 📧 Email | support1@foxtechrobot.com |
+| 📱 Phone / WhatsApp | +86 186 9812 6104 |
+| 📍 Address | No.1 Plant, HIGHLAND Industrial Park, No.35 Cai Zhi Road, Xuefu Industrial Zone, Xiqing District, Tianjin,China. |
+| 👤 Contact Person | Anni Zhang |
